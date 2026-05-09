@@ -1,0 +1,166 @@
+.cards{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+    gap: 25px;
+    margin-top: 50px;
+}
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg,#020617,#0f172a,#001b4d);
+    color: white;
+    min-height: 100vh;
+    padding: 40px;
+}
+
+/* CONTENEDOR */
+
+.container{
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* PAGINA PRINCIPAL */
+
+.inicio{
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    justify-content: center;
+    min-height: 80vh;
+}
+
+/* CAJAS */
+
+.lado{
+    flex: 1;
+    background: rgba(255,255,255,0.05);
+    padding: 40px;
+    border-radius: 25px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+/* FOTO */
+
+.perfil{
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 25px;
+    border: 4px solid #38bdf8;
+}
+
+/* TITULOS */
+
+h1{
+    color: #38bdf8;
+    margin-bottom: 25px;
+    font-size: 3rem;
+}
+
+h2{
+    color: white;
+    margin-top: 15px;
+}
+
+/* TEXTO */
+
+p{
+    margin-bottom: 20px;
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+/* BOTONES */
+
+.btn{
+    display: inline-block;
+    margin-top: 20px;
+    background: #38bdf8;
+    color: #021024;
+    text-decoration: none;
+    padding: 14px 25px;
+    border-radius: 12px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover{
+    transform: scale(1.05);
+    background: #0ea5e9;
+}
+
+/* CARDS */
+
+.cards{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+    gap: 25px;
+    margin-top: 50px;
+}
+
+.card{
+    background: rgba(255,255,255,0.05);
+    padding: 40px 25px;
+    border-radius: 20px;
+    text-decoration: none;
+    color: white;
+    text-align: center;
+    transition: 0.3s;
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+.card:hover{
+    transform: translateY(-10px);
+    background: rgba(56,189,248,0.15);
+}
+
+.card i{
+    font-size: 3rem;
+    color: #38bdf8;
+    margin-bottom: 20px;
+}
+
+/* PAGINAS INTERNAS */
+
+.info{
+    max-width: 900px;
+    background: rgba(255,255,255,0.05);
+    padding: 50px;
+    border-radius: 25px;
+    margin: auto;
+}
+
+.volver{
+    margin-top: 30px;
+}
+
+.titulo-principal{
+    text-align: center;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+    .inicio{
+        flex-direction: column;
+    }
+
+    h1{
+        font-size: 2.2rem;
+    }
+
+    body{
+        padding: 20px;
+    }
+}
